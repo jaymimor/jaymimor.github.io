@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无人干扰器产品介绍_反无人机干扰设备解析_无人干扰器厂家选型</title>
+<meta name="description" content="无人干扰器产品介绍：详解反无人机干扰设备的频段原理、功率续航、车载便携形态与合规要求，并提供选型建议与常见问题解答。">
+<meta name="keywords" content="无人干扰器,反无人机干扰设备,无人机反制,无人干扰器产品介绍">
+<meta name="theme-color" content="#0e2a47">
+<link rel="canonical" href="https://www.wurenganrao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "无人干扰器",
+      "url": "https://www.wurenganrao.example/",
+      "description": "无人干扰器产品介绍与反无人机干扰设备选型指南",
+      "foundingDate": "2016-05-01",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "WebSite",
+      "name": "无人干扰器产品介绍",
+      "url": "https://www.wurenganrao.example/",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "无人干扰器的工作原理是什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "无人干扰器通过定向发射与常见遥控频段同频的射频信号，压制约2.4GHz、5.8GHz与卫星导航频段的通联链路，使目标无人机进入失联返航或悬停状态，从而降低入侵风险。"}
+        },
+        {
+          "@type": "Question",
+          "name": "便携式无人干扰器的有效作用距离有多远？",
+          "acceptedAnswer": {"@type": "Answer", "text": "以主流手持便携机型为例，对典型消费级无人机的作用距离为1至2公里，天线增益与环境遮挡会显著影响实际表现，具体数据以第三方检测报告为准。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#12507d;
+  --brand-deep:#0e2a47;
+  --accent:#0f9b8e;
+  --accent-soft:#d7f2ef;
+  --ink:#132433;
+  --ink-soft:#4a5c6b;
+  --line:#d5e0e8;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,80,125,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .85rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{padding-left:1.2rem}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep)}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.main-nav a{padding:.35rem 0;border-bottom:2px solid transparent;color:var(--ink-soft);transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--accent)}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--brand-deep),var(--brand) 62%,#17708f);color:#eaf4fb;padding:clamp(2.2rem,6vw,4.5rem) 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin:.2rem 0 .8rem}
+.hero p{color:#c9dcea;max-width:46rem}
+.hero-badge{display:inline-block;background:rgba(15,155,142,.22);border:1px solid rgba(255,255,255,.28);color:#b9f0e9;border-radius:999px;padding:.25rem .8rem;font-size:.82rem;letter-spacing:.04em}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.18)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;font-weight:600;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,color .2s}
+.btn-primary{background:var(--accent);color:#04302c}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c2f2ec;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eaf4fb}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.35rem;color:#8fe4d9}
+.stat span{font-size:.85rem;color:#c2d7e6}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(18,80,125,.16);border-color:#b6d2e3}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .tag{display:inline-block;background:var(--accent-soft);color:#076e64;border-radius:999px;padding:.1rem .65rem;font-size:.78rem;font-weight:600;margin-bottom:.5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-wrap input{flex:1 1 16rem;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-wrap input:focus-visible{outline:2px solid var(--accent);border-color:var(--accent)}
+.search-wrap button{padding:.6rem 1.1rem;border-radius:10px;border:0;background:var(--brand);color:#fff;cursor:pointer;font-weight:600}
+.search-wrap button:hover{background:var(--brand-deep)}
+.empty-hint{display:none;color:#b3403a;font-size:.92rem;padding:.6rem 0}
+
+/* product cards */
+.product-card{display:flex;flex-direction:column}
+.product-card .media{aspect-ratio:16/9;overflow:hidden;border-radius:10px;margin:-.4rem 0 .9rem;background:#dfeaf2}
+.product-card .media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.product-card:hover .media img{transform:scale(1.05)}
+.product-meta{display:flex;justify-content:space-between;align-items:center;font-size:.83rem;color:var(--ink-soft);margin-top:.6rem}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);transition:all .18s}
+.mini-btn:hover{border-color:var(--accent);color:#076e64}
+.mini-btn.liked{background:#fdecea;border-color:#e8a8a2;color:#b3403a}
+.mini-btn.faved{background:var(--accent-soft);border-color:#8bd7cf;color:#076e64}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#e8f1f7;color:var(--brand-deep);font-weight:700}
+tbody tr:nth-child(even){background:#f8fbfd}
+tbody tr:hover{background:var(--accent-soft)}
+
+/* timeline / steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#04302c;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f2f8fc}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{transition:transform .2s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.1rem 1rem}
+
+/* cta band */
+.cta{background:linear-gradient(120deg,#0e2a47,#14577f);color:#eaf4fb;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.cta p{margin:0;color:#c4daea;font-size:.94rem;max-width:34rem}
+
+/* footer */
+.site-footer{background:#0e2135;color:#b9cbd9;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.site-footer a:hover{color:#8fe4d9}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#8ba2b4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & back-to-top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);background:var(--brand-deep);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#04302c;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.7rem .2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">无</span>无人干扰器
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">产品概述</a></li>
+        <li><a href="#principles">技术原理</a></li>
+        <li><a href="#products">机型选型</a></li>
+        <li><a href="#params">参数对比</a></li>
+        <li><a href="#workflow">部署流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">2026 年度产品介绍</span>
+        <h1>无人干扰器产品介绍</h1>
+        <p>无人干扰器是面向低空防护场景的核心装备。本页围绕无人干扰器的频段覆盖、作用距离、供电续航与合规使用，系统梳理手持便携、车载机动与固定哨位三类产品形态，帮助采购方在预算、场景与法规之间找到平衡点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看机型选型</a>
+          <a class="btn btn-ghost" href="#principles">了解技术原理</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>2.4 / 5.8 GHz</strong><span>主流通联频段覆盖</span></div>
+          <div class="stat"><strong>1—2 km</strong><span>便携机型典型距离</span></div>
+          <div class="stat"><strong>45—90 min</strong><span>内置电池续航区间</span></div>
+          <div class="stat"><strong>三类形态</strong><span>便携 / 车载 / 固定</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/antidrone-umbrella/900/640" alt="无人干扰器便携机型在户外场地上方测试定向天线发射效果" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Product Overview</span>
+        <h2>无人干扰器产品概述：低空防护的第一道缓冲</h2>
+        <p>无人干扰器并非单一功能的射频发射器，而是由侦测联动、定向干扰、电源管理与安全联锁构成的完整装置。理解其产品逻辑，比记住单个功率数字更能减少采购失误。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">场景一</span>
+          <h3>机场与厂区周界</h3>
+          <p>在围界出入口与核心设施上空布设无人干扰器，可在无人机接近时快速切断其遥控链路，为后续处置争取时间。此类场景更看重固定哨位的连续工作能力与远程联动接口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景二</span>
+          <h3>大型活动临时安保</h3>
+          <p>活动场馆人流密集、时段集中，无人干扰器多以手持便携或车载机动形态出现，强调快速展开、单兵携带与低误伤风险，避免干扰周边正常民用通信。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景三</span>
+          <h3>能源与通信机房</h3>
+          <p>变电站、油库与通信枢纽对低空拍摄尤为敏感。无人干扰器在此类场景中通常与光电识别设备配合，只对确认越界的无人机目标开启定向压制。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Working Principle</span>
+        <h2>技术原理：无人干扰器是如何让无人机“停步”的</h2>
+        <p>行业内的无人干扰器主要依靠三类射频手段发挥作用，其区别在于覆盖频段、发射功率与天线波束宽度。下面的说明有助于读者判断产品页参数表的真实含义。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>遥控链路压制</h3>
+          <p>针对 2.4GHz 与 5.8GHz 遥控频段发射同频信号，使无人机与操作端失去通联。多数消费级机型在失联后会自动进入原路返航或悬停状态，为处置留出窗口。无人干扰器该模块对天线指向性要求较高。</p>
+        </article>
+        <article class="card">
+          <h3>卫星导航干扰</h3>
+          <p>压制卫星导航接收频段后，无人机难以维持定位，部分机型会降速并降低操控精度。使用该模式的无人干扰器需要考虑对周边导航设备的影响，通常只建议在封闭试验场或经批准的场地内启用。</p>
+        </article>
+        <article class="card">
+          <h3>图传与数传阻断</h3>
+          <p>切断高清图传链路后，飞手画面中断，多数操作者会主动降低飞行高度或撤离。无人干扰器在此模式下的功率分配较为温和，适合人员密集区附近使用。</p>
+        </article>
+        <article class="card">
+          <h3>侦测与被动的配合</h3>
+          <p>单独的无人干扰器并不具备识别能力。实际部署中常与频谱侦测、雷达或光电设备联动，由侦测端给出方位与型号判断，再由干扰设备定向开机，减少无效发射与电磁污染。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Model Selection</span>
+        <h2>机型选型：三类无人干扰器产品形态</h2>
+        <p>用标签或关键词筛选，快速定位与您的使用场景匹配的无人干扰器机型。以下参数为产品介绍中的典型区间，实际配置以交付清单为准。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="productSearch" placeholder="输入场景或关键词，例如：机场、便携、车载" aria-label="搜索无人干扰器机型">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="机型标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="便携" aria-pressed="false">便携</button>
+        <button class="chip" data-filter="车载" aria-pressed="false">车载</button>
+        <button class="chip" data-filter="固定" aria-pressed="false">固定哨位</button>
+        <button class="chip" data-filter="远距" aria-pressed="false">远距</button>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的机型，请更换关键词或点击“全部”重新查看。</p>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card product-card" data-tags="便携 远距">
+          <div class="media"><img src="https://picsum.photos/seed/handheld-jammer/640/360" alt="手持便携式无人干扰器配备定向天线，单兵可快速展开" loading="lazy"></div>
+          <h3>便携式无人干扰器 H-3</h3>
+          <p>整机重量控制在 3.6kg 以内，内置锂电池支持约 50 分钟连续发射，适合临时安保与巡检任务。三频段独立开关，可按需启停。</p>
+          <div class="product-meta"><span>作用距离 1—1.5km</span><span class="likes-count">赞 128</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="车载 远距">
+          <div class="media"><img src="https://picsum.photos/seed/vehicle-jammer/640/360" alt="车载机动式无人干扰器安装于车顶，天线朝向上方空域" loading="lazy"></div>
+          <h3>车载机动式无人干扰器 V-7</h3>
+          <p>由车载电源供电，支持边走边用，天线桅杆可升至 4 米。适合大型园区与工地巡防，配合频谱侦测设备完成移动覆盖。</p>
+          <div class="product-meta"><span>作用距离 1.5—2km</span><span class="likes-count">赞 96</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="固定 远距">
+          <div class="media"><img src="https://picsum.photos/seed/fixed-jammer/640/360" alt="固定哨位式无人干扰器架设于屋面，白色防护罩内为射频模块" loading="lazy"></div>
+          <h3>固定哨位式无人干扰器 S-9</h3>
+          <p>面向机场、变电站等周界防护场景，支持 7×24 小时待机与远程指令开机。天线分区覆盖，可设定扇区与发射时长上限。</p>
+          <div class="product-meta"><span>作用距离 2km 以上</span><span class="likes-count">赞 154</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="便携">
+          <div class="media"><img src="https://picsum.photos/seed/compact-jammer/640/360" alt="背包式小型无人干扰器置于测试台，面板上有频段指示灯" loading="lazy"></div>
+          <h3>背包式无人干扰器 B-2</h3>
+          <p>面向徒步巡检与山林线路场景，采用分体式电池与轻量化机身，续航约 45 分钟。模块化设计便于更换电池延长作业时间。</p>
+          <div class="product-meta"><span>作用距离 800m—1.2km</span><span class="likes-count">赞 61</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="车载 便携">
+          <div class="media"><img src="https://picsum.photos/seed/portable-kit/640/360" alt="便携箱式无人干扰器套件包含主机、天线与备用电池" loading="lazy"></div>
+          <h3>箱式套件无人干扰器 K-5</h3>
+          <p>主机与天线收纳于防护箱内，展开时间约 3 分钟，兼顾车载运输与临时架设。适合需要频繁转移阵地的外场测试与演练。</p>
+          <div class="product-meta"><span>作用距离 1—1.5km</span><span class="likes-count">赞 74</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card product-card" data-tags="固定">
+          <div class="media"><img src="https://picsum.photos/seed/city-jammer/640/360" alt="城市周界部署的固定式无人干扰器与监控杆并排安装" loading="lazy"></div>
+          <h3>周界联动无人干扰器 C-6</h3>
+          <p>强调与既有安防平台的协议对接，可由视频智能分析触发开机，适合已有监控体系的老场区改造，减少新增设备投入。</p>
+          <div class="product-meta"><span>作用距离 1.2—1.8km</span><span class="likes-count">赞 88</span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn">点赞</button>
+            <button class="mini-btn fav-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="params">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Parameters</span>
+        <h2>参数对比：读懂无人干扰器的关键指标</h2>
+        <p>选型时常被问及的三项参数是频段、功率与天线增益。下表给出三类形态的典型差异，建议结合现场遮挡情况做实测验证。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">三类无人干扰器形态参数对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">机型形态</th>
+              <th scope="col">覆盖频段</th>
+              <th scope="col">典型距离</th>
+              <th scope="col">供电方式</th>
+              <th scope="col">适用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>手持便携</td>
+              <td>2.4G / 5.8G / 导航</td>
+              <td>1—1.5km</td>
+              <td>内置锂电池</td>
+              <td>临时安保、巡检</td>
+            </tr>
+            <tr>
+              <td>车载机动</td>
+              <td>2.4G / 5.8G / 导航</td>
+              <td>1.5—2km</td>
+              <td>车载 12V / 24V</td>
+              <td>园区巡防、演练</td>
+            </tr>
+            <tr>
+              <td>固定哨位</td>
+              <td>多频段可选</td>
+              <td>2km 以上</td>
+              <td>市电配 UPS</td>
+              <td>机场、站场周界</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Deployment</span>
+        <h2>部署流程：从现场勘查到验收的四步走</h2>
+        <p>一套无人干扰器自上架到可用，通常经历四个环节。按流程推进可以显著减少返工与不必要的电磁干扰风险。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>现场勘查</h3>
+          <p>记录周边基站、雷达与航路分布，确认发射扇区不会影响到正常民用业务，为无人干扰器角度选型提供依据。</p>
+        </article>
+        <article class="step">
+          <h3>设备安装</h3>
+          <p>按图纸固定天线与主机，完成接地与防水处理，确保无人干扰器在恶劣天气下仍有稳定的电气性能。</p>
+        </article>
+        <article class="step">
+          <h3>联调测试</h3>
+          <p>在封闭空域开展多机型实测，记录不同距离与遮挡条件下的实际效果，据此修正扇区与功率分配。</p>
+        </article>
+        <article class="step">
+          <h3>交付验收</h3>
+          <p>整理效果测试记录、操作手册与合规文件，对值守人员进行培训，明确无人干扰器的启停权限与审批流程。</p>
+        </article>
+      </div>
+      <div class="cta" style="margin-top:2rem">
+        <div>
+          <h2>需要一份匹配现场的无人干扰器配置建议？</h2>
+          <p>描述场地环境、面积与预算区间，我们将按无人干扰器的形态差异给出可选方案与注意事项说明。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>无人干扰器常见问题</h2>
+        <p>以下问题来自采购与使用环节的高频疑问，内容聚焦无人干扰器的产品属性与部署边界。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>无人干扰器能否识别目标型号？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>单独的无人干扰器不具备识别能力。它只负责在指定频段发射压制信号，目标判断需依赖频谱侦测、雷达或光电设备先行确认，再联动无人干扰器开机。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>便携式无人干扰器的有效距离怎么理解？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>标称距离通常在无遮挡、天线正对目标的条件下测得。实际使用中，建筑物、树木与地形会造成明显衰减，建议按标称值的六成左右预估，并在现场做实测校核。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>使用无人干扰器需要考虑哪些合规要求？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>射频发射设备的使用需遵循所在区域的无线电管理与空域管理要求。采购前应确认设备的频段设置与功率上限，并明确操作审批流程；固定部署往往还需进行电磁环境影响评估。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>无人干扰器的电池续航为何差异较大？</span>
+          <span class="icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>续航取决于开启的频段数量、发射功率与环境温度。多频段同时开启会比单频段耗电更快。选择可换电池或支持外接电源的无人干扰器，能有效延长连续作业时间。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>无人干扰器</h3>
+        <p>无人干扰器产品介绍专题，涵盖反无人机干扰设备的原理、形态选型、参数解读与部署流程，为低空防护采购提供可核对的参考信息。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">产品概述</a></li>
+          <li><a href="#principles">技术原理</a></li>
+          <li><a href="#products">机型选型</a></li>
+          <li><a href="#workflow">部署流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>参数以交付清单为准</li>
+          <li>使用需遵守当地法规</li>
+          <li>建议现场实测校核</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 无人干扰器产品介绍</span>
+      <span>内容更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 机型筛选（标签 + 搜索） */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .product-card');
+  var searchInput = document.getElementById('productSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选无人干扰器机型');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var wrap = btn.closest('.product-card');
+      var countEl = wrap.querySelector('.likes-count');
+      var num = parseInt(countEl.textContent.replace(/\D/g,''),10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '点赞';
+        countEl.textContent = '赞 ' + (num - 1);
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '已点赞';
+        countEl.textContent = '赞 ' + (num + 1);
+        showToast('感谢点赞，已记录您的关注');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('faved');
+        btn.textContent = '已收藏';
+        showToast('已收藏该无人干扰器机型');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
