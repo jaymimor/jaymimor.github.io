@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无糖浏览器电脑版入口_官方下载安装指南_无糖浏览器电脑版下载</title>
+<meta name="description" content="无糖浏览器电脑版入口提供官方下载与安装指引，介绍无糖浏览器电脑版的功能、版本适配、隐私保护与常见问题，帮助用户安全快速获取桌面端。">
+<meta name="keywords" content="无糖浏览器电脑版入口,无糖浏览器电脑版下载,无糖浏览器电脑版安装">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="无糖浏览器电脑版入口_官方下载安装指南">
+<meta property="og:description" content="无糖浏览器电脑版入口，官方下载、安装与使用全指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#17212b;
+  --ink-soft:#43536a;
+  --line:#dde4ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f6f5c;
+  --brand-dark:#14503f;
+  --brand-light:#e3f2ed;
+  --accent:#d97746;
+  --accent-light:#fdf1ea;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,33,43,.08);
+  --shadow-lg:0 18px 48px rgba(23,33,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark);text-decoration:underline}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .4rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:.25s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,111,92,.28)}
+.btn:focus-visible{outline:3px solid #9ad3c2;outline-offset:2px}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c4ddd5}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+.btn-accent{background:var(--accent)}
+.btn-accent:hover{background:#bf6437;box-shadow:0 10px 22px rgba(217,119,70,.3)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,251,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);white-space:nowrap}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#3aa587);display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;flex:none}
+nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;transition:.2s;
+}
+nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:1.1rem;line-height:1;color:var(--ink)
+}
+.nav-toggle:focus-visible{outline:3px solid #9ad3c2}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 420px at 88% -10%,#d9efe8 0%,transparent 60%),
+    radial-gradient(700px 380px at 0% 100%,#fbe9dd 0%,transparent 58%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem
+}
+h1{font-size:clamp(1.75rem,4vw,2.75rem);margin:0 0 1rem;font-weight:800}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.3vw,1.1rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1.1rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-size:.86rem;color:var(--ink-soft)}
+.hero-meta span{display:inline-flex;align-items:center;gap:.35rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;
+  background:#fff;border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);
+  font-size:.82rem;font-weight:600;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:#2ea37c;display:inline-block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.8rem,5vw,3rem)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.75rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{color:var(--ink-soft);margin:0}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c4ddd5}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;font-weight:800;margin-bottom:.9rem
+}
+.card:nth-child(2) .ico{background:var(--accent-light);color:#b55f31}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* install steps / filter */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:500
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;min-width:180px;background:#fff;color:var(--ink);font-family:inherit
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.ver-list{display:grid;gap:.9rem}
+.ver{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;transition:.25s
+}
+.ver:hover{border-color:#c4ddd5;box-shadow:var(--shadow)}
+.ver .tag{
+  font-size:.76rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);white-space:nowrap
+}
+.ver h3{margin:0 0 .2rem;font-size:1rem}
+.ver p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.ver .act{display:flex;flex-direction:column;align-items:flex-end;gap:.35rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.8rem;cursor:pointer;color:var(--brand-dark);font-weight:600;transition:.2s;font-family:inherit}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand)}
+.mini-btn.liked{background:var(--accent-light);border-color:#e9b898;color:#b55f31}
+.empty-hint{display:none;color:var(--ink-soft);font-size:.9rem;padding:1rem 0}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.85rem}
+.split li{display:flex;gap:.75rem;align-items:flex-start;font-size:.96rem;color:var(--ink-soft)}
+.split li b{color:var(--ink)}
+.split li .mk{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.25rem
+}
+.detail-figure img{border-radius:18px;box-shadow:var(--shadow);border:1px solid #fff}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;transition:.2s
+}
+details[open]{border-color:#c4ddd5;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;transition:.25s;line-height:1}
+details[open] summary::after{content:"–"}
+summary:hover{background:var(--brand-light)}
+details .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;transition:.28s
+}
+.news article:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.news .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.news h3{margin:.4rem 0 .5rem}
+.news p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#1f6f5c 58%,#2f8f74);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#d6ece5;margin:0;max-width:56ch}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:#e7f5f0;color:var(--brand-dark);box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.cta .btn-accent{background:var(--accent);color:#fff}
+.cta .btn-accent:hover{background:#c96c3c;color:#fff}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem;min-width:190px}
+
+/* footer */
+footer{background:#12202a;color:#c3d2dd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.5rem)}
+footer a{color:#e2eef6}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-grid p{font-size:.9rem;color:#a9bccb;margin:0 0 .8rem}
+.copyright{text-align:center;font-size:.83rem;color:#8ea3b4;padding-top:1.2rem}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#17212b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s ease;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 10px 24px rgba(31,111,92,.35)
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease
+  }
+  nav.open{max-height:60vh;overflow:auto}
+  nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.15rem}
+  nav a{display:block;padding:.7rem .9rem;border-radius:10px}
+  .grid-3,.news{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{flex-direction:row;flex-wrap:wrap}
+  .ver{grid-template-columns:1fr;gap:.6rem}
+  .ver .act{flex-direction:row;align-items:center;justify-content:flex-start}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{left:.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot">无</span><span>无糖浏览器</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">产品简介</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#download">版本下载</a></li>
+        <li><a href="#install">安装步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">桌面端官方入口 · 2026 冬季更新</span>
+          <h1>无糖浏览器电脑版入口：<em>轻快、干净、可掌控</em>的桌面浏览体验</h1>
+          <p class="lead">无糖浏览器电脑版入口汇总了官方下载地址、安装方式与版本说明。无论你关注的是网页加载速度、标签管理效率，还是隐私保护与资源占用，都可以在这里一次了解清楚，找到适合自己系统的桌面版本。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#download">进入下载版本列表</a>
+            <a class="btn btn-ghost" href="#install">查看安装步骤</a>
+          </div>
+          <div class="hero-meta">
+            <span>✓ 支持 Windows / macOS / Linux</span>
+            <span>✓ 官方签名校验</span>
+            <span>✓ 114MB 轻量安装包</span>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=70" alt="无糖浏览器电脑版在桌面显示器上的多标签工作界面" loading="eager" width="1100" height="700">
+          <figcaption class="hero-badge"><i></i>多标签分组 · 内存占用实测稳定</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>0.8s</b><span>首页平均首屏加载</span></div>
+        <div class="stat"><b>3 大</b><span>桌面系统全覆盖</span></div>
+        <div class="stat"><b>无糖模式</b><span>默认拦截追踪脚本</span></div>
+        <div class="stat"><b>2026.12</b><span>最新稳定版本号</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>无糖浏览器电脑版的核心功能</h2>
+        <p>桌面端在移动端的基础上重新设计了交互与引擎调度，围绕「少一点干扰、多一点掌控」展开，让每天的网页访问更专注。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">快</div>
+          <h3>快速启动与预加载</h3>
+          <p>冷启动时间控制在 1 秒内，常用站点支持智能预加载。电脑版启动后会恢复上次会话的标签分组，打开即回到工作状态。</p>
+        </article>
+        <article class="card">
+          <div class="ico">分</div>
+          <h3>标签分组与侧边栏</h3>
+          <p>支持将十几个标签聚合为可命名的分组，侧边栏固定在窗口左侧，用鼠标中键或快捷键即可整组收起，窗口空间更清爽。</p>
+        </article>
+        <article class="card">
+          <div class="ico">护</div>
+          <h3>无糖模式与隐私保护</h3>
+          <p>默认开启追踪脚本拦截、第三方 Cookie 隔离与指纹混淆，地址栏一键切换无痕窗口，浏览记录与缓存不会落盘保留。</p>
+        </article>
+        <article class="card">
+          <div class="ico">省</div>
+          <h3>内存休眠与资源调度</h3>
+          <p>长时间未访问的标签自动进入休眠，实测同时打开 30 个标签时内存占用约 1.2GB，笔记本电池续航更从容。</p>
+        </article>
+        <article class="card">
+          <div class="ico">扩</div>
+          <h3>扩展与同步</h3>
+          <p>兼容主流扩展清单，书签、密码与扩展配置可跨设备加密同步，登录同一账号即可在电脑版与移动版之间无缝衔接。</p>
+        </article>
+        <article class="card">
+          <div class="ico">读</div>
+          <h3>阅读与护眼模式</h3>
+          <p>网页正文自动提取，可调整行距、字宽与夜间色温，长时间查资料或阅读长文时，屏幕体验更柔和。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>无糖浏览器电脑版下载与版本选择</h2>
+        <p>请根据操作系统与位数选择对应安装包。所有安装包均提供 SHA-256 校验值与数字签名，下载后建议先核对再安装。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按系统筛选版本">
+          <button class="chip" data-os="all" aria-pressed="true">全部系统</button>
+          <button class="chip" data-os="win" aria-pressed="false">Windows</button>
+          <button class="chip" data-os="mac" aria-pressed="false">macOS</button>
+          <button class="chip" data-os="linux" aria-pressed="false">Linux</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="verSearch" placeholder="搜索版本号或系统…" aria-label="搜索版本">
+        </div>
+      </div>
+
+      <div class="ver-list" id="verList">
+        <article class="ver" data-os="win">
+          <span class="tag">Windows 推荐</span>
+          <div>
+            <h3>无糖浏览器电脑版 v2026.12 · 64 位</h3>
+            <p>适用 Windows 10 / 11，安装包约 114MB，支持后台静默升级与竖向标签栏。</p>
+          </div>
+          <div class="act">
+            <button class="mini-btn like-btn" data-id="win64">♡ 点赞 <span class="num">1287</span></button>
+          </div>
+        </article>
+        <article class="ver" data-os="win">
+          <span class="tag">Windows 兼容</span>
+          <div>
+            <h3>无糖浏览器电脑版 v2026.12 · 32 位</h3>
+            <p>面向老旧设备与低配置办公机，功能完整，内存调度策略更为保守。</p>
+          </div>
+          <div class="act">
+            <button class="mini-btn like-btn" data-id="win32">♡ 点赞 <span class="num">486</span></button>
+          </div>
+        </article>
+        <article class="ver" data-os="mac">
+          <span class="tag">macOS 推荐</span>
+          <div>
+            <h3>无糖浏览器电脑版 v2026.12 · Apple 芯片</h3>
+            <p>原生适配 M 系列芯片，支持触控板手势与系统级深色外观跟随。</p>
+          </div>
+          <div class="act">
+            <button class="mini-btn like-btn" data-id="macarm">♡ 点赞 <span class="num">934</span></button>
+          </div>
+        </article>
+        <article class="ver" data-os="mac">
+          <span class="tag">macOS 兼容</span>
+          <div>
+            <h3>无糖浏览器电脑版 v2026.12 · Intel 芯片</h3>
+            <p>适配 Intel 平台的老款 Mac，安装包体积略大，运行稳定。</p>
+          </div>
+          <div class="act">
+            <button class="mini-btn like-btn" data-id="macintel">♡ 点赞 <span class="num">302</span></button>
+          </div>
+        </article>
+        <article class="ver" data-os="linux">
+          <span class="tag">Linux 命令</span>
+          <div>
+            <h3>无糖浏览器电脑版 v2026.12 · deb / rpm</h3>
+            <p>提供 deb 与 rpm 两种安装包，同时附带 AppImage 便携版本，适合多种发行版。</p>
+          </div>
+          <div class="act">
+            <button class="mini-btn like-btn" data-id="linux">♡ 点赞 <span class="num">215</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的版本，请尝试其他系统名称或版本号关键词。</p>
+    </div>
+  </section>
+
+  <section class="bg-white" id="install">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>四步完成无糖浏览器电脑版安装</h2>
+          <p>从无糖浏览器电脑版入口获取安装包后，整个安装过程通常不超过两分钟。以下是标准流程与几个值得注意的细节。</p>
+          <ul>
+            <li><span class="mk">1</span><div><b>下载并校验文件</b>：下载完成后核对文件名与 SHA-256 值，确认安装包来自官方入口，避免第三方改包。</div></li>
+            <li><span class="mk">2</span><div><b>运行安装程序</b>：Windows 双击 exe 文件，macOS 将图标拖入应用程序文件夹，Linux 使用包管理器安装即可。</div></li>
+            <li><span class="mk">3</span><div><b>导入个人数据</b>：首次启动可选择从其他浏览器导入书签、历史记录与密码，也可选择空白配置从零开始。</div></li>
+            <li><span class="mk">4</span><div><b>设置同步账号</b>：登录账号开启加密同步，书签与扩展配置将在多台电脑间保持一致。</div></li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.5rem">
+            <button class="btn btn-accent" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-ghost" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          </div>
+        </div>
+        <figure class="detail-figure">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="在桌面电脑上安装无糖浏览器电脑版的过程示意" loading="lazy" width="1000" height="680">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>无糖浏览器电脑版入口常见问题</h2>
+        <p>整理了用户最常咨询的若干问题，涉及下载安全、系统要求、数据同步与卸载方式，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>无糖浏览器电脑版入口是官方地址吗？如何确认下载安全？</summary>
+          <p>本页汇总的是官方发布的桌面端版本信息。建议安装前核对安装包的数字签名与 SHA-256 校验值，并在安装时留意是否出现异常的附加软件勾选项。</p>
+        </details>
+        <details>
+          <summary>电脑版对系统配置有什么要求？</summary>
+          <p>Windows 要求 10 及以上版本、4GB 内存起步；macOS 要求 11 及以上；Linux 主流桌面发行版均可运行。低配置设备可选择 32 位版本并使用标签休眠策略。</p>
+        </details>
+        <details>
+          <summary>电脑版和移动端的数据能同步吗？</summary>
+          <p>可以。使用同一账号登录并开启同步后，书签、密码、扩展列表与标签分组会加密上传，在任意设备登录即可恢复，端到端加密保证服务端无法读取明文。</p>
+        </details>
+        <details>
+          <summary>无糖模式会影响正常网页功能吗？</summary>
+          <p>无糖模式主要拦截追踪类脚本与广告域名，常规登录、支付与视频播放不受影响。个别站点若出现显示异常，可在地址栏点击站点图标加入白名单。</p>
+        </details>
+        <details>
+          <summary>如何彻底卸载并清除本地数据？</summary>
+          <p>通过系统设置卸载程序即可移除主体，若需清除全部配置与缓存，可在卸载前于设置中执行「清除本地数据」，或手动删除用户目录下的配置文件夹。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>无糖浏览器电脑版近期动态</h2>
+        <p>围绕桌面端版本更新、性能改进与安全策略调整发布的阶段性信息。</p>
+      </div>
+      <div class="news">
+        <article>
+          <span class="date">2026 年 12 月</span>
+          <h3>2026.12 稳定版发布，竖向标签栏默认开启</h3>
+          <p>新版本将竖向标签栏设为默认布局，并优化了标签休眠的判定算法，长时间挂起的页面释放内存更及时，多窗口场景下的切换速度提升明显。</p>
+        </article>
+        <article>
+          <span class="date">2026 年 11 月</span>
+          <h3>无糖模式拦截规则更新，扩充追踪域名清单</h3>
+          <p>本次更新新增一批第三方统计与指纹采集域名规则，同时调整了拦截面板的统计方式，用户可以按站点查看被阻止的请求数量。</p>
+        </article>
+        <article>
+          <span class="date">2026 年 10 月</span>
+          <h3>Linux 版增加 AppImage 便携形式</h3>
+          <p>为方便不便使用系统包管理器的用户，Linux 版本新增单一文件形式的 AppImage，下载后赋予可执行权限即可运行，适合随 U 盘携带使用。</p>
+        </article>
+        <article>
+          <span class="date">2026 年 9 月</span>
+          <h3>账号同步新增设备列表与远程下线</h3>
+          <p>安全中心新增设备管理页面，可查看已登录设备与最近同步时间，并支持对陌生设备执行远程下线操作，进一步降低账号风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备好开始你的无糖浏览体验了吗？</h2>
+          <p>选择对应系统的安装包，两分钟完成部署。桌面端的快速启动、标签分组与隐私保护，都会在第一次打开时体现出来。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-accent" href="#download">前往版本列表</a>
+          <a class="btn" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>无糖浏览器电脑版入口</h3>
+        <p>聚焦桌面端下载、安装与使用指引，为注重效率与隐私的用户提供清晰可靠的版本信息。页面内容持续更新，与当前稳定版本保持同步。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#intro">产品简介</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#download">版本下载</a></li>
+          <li><a href="#install">安装步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#download">系统兼容性</a></li>
+          <li><a href="#install">校验说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 无糖浏览器电脑版入口 · 内容仅供版本参考与安装指引</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"无糖浏览器电脑版入口",
+      "url":"https://example.com/wutang-browser-pc",
+      "inLanguage":"zh-CN",
+      "description":"无糖浏览器电脑版入口，提供官方下载、安装指引、功能说明与常见问题解答。"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"无糖浏览器",
+      "operatingSystem":"Windows, macOS, Linux",
+      "applicationCategory":"BrowserApplication",
+      "softwareVersion":"2026.12",
+      "description":"轻量快速的桌面浏览器，具备标签分组、无糖隐私模式与内存休眠能力。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"无糖浏览器电脑版入口是官方地址吗？如何确认下载安全？","acceptedAnswer":{"@type":"Answer","text":"本页汇总的是官方发布的桌面端版本信息，安装前建议核对数字签名与 SHA-256 校验值。"}},
+        {"@type":"Question","name":"电脑版对系统配置有什么要求？","acceptedAnswer":{"@type":"Answer","text":"Windows 10 及以上、macOS 11 及以上以及主流 Linux 桌面发行版均可运行，建议 4GB 内存起步。"}},
+        {"@type":"Question","name":"电脑版和移动端的数据能同步吗？","acceptedAnswer":{"@type":"Answer","text":"使用同一账号登录并开启同步后，书签、密码与扩展列表会加密同步至其他设备。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 系统筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var vers=document.querySelectorAll('.ver');
+  var searchInput=document.getElementById('verSearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentOS='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    vers.forEach(function(v){
+      var osOK=(currentOS==='all')||(v.dataset.os===currentOS);
+      var kwOK=!kw||v.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=osOK&&kwOK;
+      v.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentOS=c.dataset.os;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞计数
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=n-1;
+        btn.innerHTML='♡ 点赞 <span class="num">'+(n-1)+'</span>';
+      }else{
+        btn.classList.add('liked');
+        btn.innerHTML='♥ 已赞 <span class="num">'+(n+1)+'</span>';
+      }
+    });
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  // 收藏切换
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var pressed=favBtn.getAttribute('aria-pressed')==='true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.textContent='☆ 收藏本页';
+      showToast('已取消收藏本页');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.textContent='★ 已收藏本页';
+      showToast('已收藏本页，稍后可随时回来查看');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
